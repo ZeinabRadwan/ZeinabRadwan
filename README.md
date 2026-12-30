@@ -47,7 +47,7 @@ Built with the OpenAI API. I have also tested Gemini and DeepSeek.
 | Area | Services |
 |---|---|
 | Saudi services | Nafath, Nafith, ZATCA e-invoicing |
-| Payments | HyperPay, Moyasar, Stripe, Tabby, Tamara, Fawaterk and other gateways |
+| Payments | HyperPay, Moyasar, STC Pay, Stripe, Tabby, Tamara, Fawaterk and other gateways |
 | Online meetings | Zoom (API, SDK and webhooks), Jitsi |
 | Messaging | WhatsApp through Twilio, Firebase Cloud Messaging, Mailtrap and SMTP |
 | Media and real time | YouTube Data API, WebSockets with Laravel Reverb |
@@ -65,7 +65,5 @@ Built with the OpenAI API. I have also tested Gemini and DeepSeek.
 | Also worked with | Next.js, Angular, Node.js, Express.js, Python, Django, GraphQL |
 
 ## Contact
-
-Open to full-time roles in Egypt and the Gulf.
 
 [LinkedIn](https://www.linkedin.com/in/zeinab-abdelghaffar/) | [zeinabradwan888@gmail.com](mailto:zeinabradwan888@gmail.com)
