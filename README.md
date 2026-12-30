@@ -47,7 +47,7 @@ Built with the OpenAI API. I have also tested Gemini and DeepSeek.
 | Area | Services |
 |---|---|
 | Saudi services | Nafath, Nafith, ZATCA e-invoicing |
-| Payments | Stripe, Tabby, Tamara, Fawaterk and other local and international gateways |
+| Payments | HyperPay, Moyasar, Stripe, Tabby, Tamara, Fawaterk and other gateways |
 | Online meetings | Zoom (API, SDK and webhooks), Jitsi |
 | Messaging | WhatsApp through Twilio, Firebase Cloud Messaging, Mailtrap and SMTP |
 | Media and real time | YouTube Data API, WebSockets with Laravel Reverb |
